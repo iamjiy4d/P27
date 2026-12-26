@@ -15,7 +15,7 @@ def is_even(number):
         print(not is_even)
 is_even(int(input("enter your number:- ")))
 
-#Q1. Write a function largest(a, b, c) that
+#Q3. Write a function largest(a, b, c) that
 #returns the largest of three numbers without using max().
 
 def largest(a,b,c):
@@ -61,7 +61,7 @@ remove_duplicates([1,2,2,3,4,4,5])
 # Ignore capitalization, and assume there's no punctuation.
 
 
-#Q3. Write a function factorial(n) that returns 
+#Q6. Write a function factorial(n) that returns 
 # the factorial of a non-negative integer using a loop.
 
 def factorial(n):
